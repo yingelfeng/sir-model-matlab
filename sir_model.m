@@ -2,7 +2,7 @@ function [dydt] = sir_model(t,y, BETA, GAMMA)
 %{
 --- Inputs ---
 t: time
-y1: suceptible population
+y1: susceptible population
 y2: infected
 y3: recovered
 BETA: beta
